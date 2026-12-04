@@ -1,0 +1,6 @@
+// Add inside android/app/build.gradle.kts dependencies { ... }
+// (Or in Groovy build.gradle: implementation 'com.google.android.gms:play-services-ads:23.6.0')
+
+dependencies {
+    implementation("com.google.android.gms:play-services-ads:23.6.0")
+}
